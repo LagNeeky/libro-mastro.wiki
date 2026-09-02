@@ -54,9 +54,9 @@ Bug fix e funzionalità emerse dal beta testing.
 
 *Prossimo passo pianificato.*
 
-- ⚪ Nuove sottoclassi
-- ⚪ Nuovi incantesimi
-- ⚪ Regole opzionali (es. varianti di caratteristiche razziali, ecc. — da valutare quali integrare)
+- ✅ Nuove sottoclassi
+- ✅ Nuovi incantesimi
+- ✅ Regole opzionali (es. varianti di caratteristiche razziali, ecc. — da valutare quali integrare)
 
 ## Fase 6 — Riorganizzazione della navigazione ⚪
 
