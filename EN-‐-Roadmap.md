@@ -50,9 +50,7 @@ Bug fixes and features that came out of beta testing.
 - ✅ General Proficiencies section (tools, kits, vehicles)
 - ✅ Fixed the data-update mechanism: official content now always updates automatically for every player, instead of getting stuck on old versions
 
-## Phase 5 — Tasha's Cauldron of Everything ⚪
-
-*Next planned step.*
+## Phase 5 — Tasha's Cauldron of Everything ✅
 
 - ✅ New subclasses
 - ✅ New spells
