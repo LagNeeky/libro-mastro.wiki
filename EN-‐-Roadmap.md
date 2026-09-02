@@ -54,9 +54,9 @@ Bug fixes and features that came out of beta testing.
 
 *Next planned step.*
 
-- ⚪ New subclasses
-- ⚪ New spells
-- ⚪ Optional rules (e.g., racial trait variants, etc. — which ones to include is still to be decided)
+- ✅ New subclasses
+- ✅ New spells
+- ✅ Optional rules (e.g., racial trait variants, etc. — which ones to include is still to be decided)
 
 ## Phase 6 — Navigation Reorganization ⚪
 
