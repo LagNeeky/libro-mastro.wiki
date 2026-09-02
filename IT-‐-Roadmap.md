@@ -52,8 +52,6 @@ Bug fix e funzionalità emerse dal beta testing.
 
 ## Fase 5 — Tasha's Cauldron of Everything ⚪
 
-*Prossimo passo pianificato.*
-
 - ✅ Nuove sottoclassi
 - ✅ Nuovi incantesimi
 - ✅ Regole opzionali (es. varianti di caratteristiche razziali, ecc. — da valutare quali integrare)
