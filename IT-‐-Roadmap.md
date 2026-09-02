@@ -50,7 +50,7 @@ Bug fix e funzionalità emerse dal beta testing.
 - ✅ Sezione Competenze Generiche (strumenti, kit, veicoli)
 - ✅ Correzione del meccanismo di aggiornamento dati: i contenuti ufficiali si aggiornano sempre automaticamente per tutti i giocatori, senza restare bloccati su versioni vecchie
 
-## Fase 5 — Tasha's Cauldron of Everything ⚪
+## Fase 5 — Tasha's Cauldron of Everything ✅
 
 - ✅ Nuove sottoclassi
 - ✅ Nuovi incantesimi
