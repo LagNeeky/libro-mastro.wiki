@@ -60,7 +60,7 @@ Bug fix e funzionalità emerse dal beta testing.
 
 Una volta stabile il contenuto per i giocatori:
 
-- ⚪ Raggruppamento delle tab in due contenitori principali: **Giocatore+** (Schede PG, Carta d'Identità, Razze, Classi, Trasfondi, Talenti, Incantesimi, Equipaggiamento, Appunti, Conoscenza, Mappe) e **Master** (vedi Fase 7)
+- ⚪ Raggruppamento delle tab in due contenitori principali: **Giocatore +** (Schede PG, Carta d'Identità, Razze, Classi, Trasfondi, Talenti, Incantesimi, Equipaggiamento, Appunti, Conoscenza, Mappe) e **Master +** (vedi Fase 7)
 - ⚪ La tab "Regole" resta sempre visibile fuori dai gruppi
 - ⚪ Da definire: se il riordino delle tab resterà libero solo dentro ciascun gruppo o anche tra i gruppi stessi
 
