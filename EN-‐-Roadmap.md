@@ -60,7 +60,7 @@ Bug fixes and features that came out of beta testing.
 
 Once player-facing content is stable:
 
-- ⚪ Group tabs into two main containers: **Player+** (Character Sheets, Identity Card, Races, Classes, Backgrounds, Feats, Spells, Equipment, Notes, Knowledge, Maps) and **Master** (see Phase 7)
+- ⚪ Group tabs into two main containers: **Player +** (Character Sheets, Identity Card, Races, Classes, Backgrounds, Feats, Spells, Equipment, Notes, Knowledge, Maps) and **Master +** (see Phase 7)
 - ⚪ The "Rules" tab stays always visible outside the groups
 - ⚪ Still to decide: whether tab reordering will stay limited to within each group, or also work across groups
 
