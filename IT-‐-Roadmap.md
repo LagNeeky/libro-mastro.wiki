@@ -56,20 +56,20 @@ Bug fix e funzionalità emerse dal beta testing.
 - ✅ Nuovi incantesimi
 - ✅ Regole opzionali (es. varianti di caratteristiche razziali, ecc. — da valutare quali integrare)
 
-## Fase 6 — Riorganizzazione della navigazione ⚪
+## Fase 6 — Riorganizzazione della navigazione ✅
 
 Una volta stabile il contenuto per i giocatori:
 
-- ⚪ Raggruppamento delle tab in due contenitori principali: **Giocatore +** (Schede PG, Carta d'Identità, Razze, Classi, Trasfondi, Talenti, Incantesimi, Equipaggiamento, Appunti, Conoscenza, Mappe) e **Master +** (vedi Fase 7)
-- ⚪ La tab "Regole" resta sempre visibile fuori dai gruppi
-- ⚪ Da definire: se il riordino delle tab resterà libero solo dentro ciascun gruppo o anche tra i gruppi stessi
+- ✅ Raggruppamento delle tab in due contenitori principali: **Giocatore +** (Schede PG, Carta d'Identità, Razze, Classi, Trasfondi, Talenti, Incantesimi, Equipaggiamento, Appunti, Conoscenza, Mappe) e **Master +** (vedi Fase 7)
+- ✅ La tab "Regole" resta sempre visibile fuori dai gruppi
+- ✅ Da definire: se il riordino delle tab resterà libero solo dentro ciascun gruppo o anche tra i gruppi stessi
 
 ## Fase 7 — Strumenti per il Master ⚪
 
 Lavoro completamente nuovo, da costruire da zero.
 
-- ⚪ Tracker dei turni di combattimento
-- ⚪ Schede semplificate per PNG e Mostri
+- ✅ Tracker dei turni di combattimento
+- ✅ Schede semplificate per PNG e Mostri
 - ⚪ Altre funzioni di supporto alla conduzione della partita (da definire insieme man mano)
 
 ---
