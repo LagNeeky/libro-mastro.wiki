@@ -56,20 +56,20 @@ Bug fixes and features that came out of beta testing.
 - ✅ New spells
 - ✅ Optional rules (e.g., racial trait variants, etc. — which ones to include is still to be decided)
 
-## Phase 6 — Navigation Reorganization ⚪
+## Phase 6 — Navigation Reorganization ✅
 
 Once player-facing content is stable:
 
-- ⚪ Group tabs into two main containers: **Player +** (Character Sheets, Identity Card, Races, Classes, Backgrounds, Feats, Spells, Equipment, Notes, Knowledge, Maps) and **Master +** (see Phase 7)
-- ⚪ The "Rules" tab stays always visible outside the groups
-- ⚪ Still to decide: whether tab reordering will stay limited to within each group, or also work across groups
+- ✅ Group tabs into two main containers: **Player +** (Character Sheets, Identity Card, Races, Classes, Backgrounds, Feats, Spells, Equipment, Notes, Knowledge, Maps) and **Master +** (see Phase 7)
+- ✅ The "Rules" tab stays always visible outside the groups
+- ✅ Still to decide: whether tab reordering will stay limited to within each group, or also work across groups
 
 ## Phase 7 — Dungeon Master Tools ⚪
 
 Entirely new work, to be built from scratch.
 
-- ⚪ Combat turn tracker
-- ⚪ Simplified sheets for NPCs and Monsters
+- ✅ Combat turn tracker
+- ✅ Simplified sheets for NPCs and Monsters
 - ⚪ Other game-running support features (to be defined together as we go)
 
 ---
